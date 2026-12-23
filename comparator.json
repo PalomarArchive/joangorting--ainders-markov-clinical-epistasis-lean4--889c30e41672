@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MarkovClinical.stratified_2x3xK_minimal_basis_connected",
+    "MarkovClinical.stratified_2x3xK_deg4_disconnected",
+    "MarkovClinical.stratified_2x3xK_positive_margin_threshold",
+    "MarkovClinical.cube3_minimal_basis_connected",
+    "MarkovClinical.cube3_markov_degree_lower_six",
+    "MarkovClinical.cube3_no_positive_margin_threshold",
+    "MarkovClinical.quasi_indep_minimal_basis_connected",
+    "MarkovClinical.quasi_indep_4x4_positive_margin_threshold",
+    "MarkovClinical.diag_subtable_3x3_minimal_basis_connected",
+    "MarkovClinical.diag_subtable_3x3_no_positive_margin_threshold"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

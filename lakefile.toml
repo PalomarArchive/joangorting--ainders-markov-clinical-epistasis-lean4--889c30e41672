@@ -1,0 +1,28 @@
+name = "markov_clinical_dk10"
+version = "0.1.0"
+description = "Machine-checked Lean 4.36.0 degree-optimal Markov bases, exact Markov degrees, and sharp positive-margin fiber-connectivity thresholds for stratified clinical trials and diploid genetic epistasis"
+license = "MIT"
+keywords = ["math", "algebraic-statistics", "markov-basis", "contingency-tables", "clinical-trials", "epistasis"]
+defaultTargets = ["MarkovClinical", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "MarkovClinical"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
